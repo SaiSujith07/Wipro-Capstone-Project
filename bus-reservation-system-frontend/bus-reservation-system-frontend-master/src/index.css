@@ -1,0 +1,133 @@
+:root {
+  --primary-color: #d9534f;   /* Red */
+  --secondary-color: #343a40; /* Dark gray */
+  --light-gray: #f8f9fa;      /* Background */
+  --text-color: #495057;      /* Standard text */
+  --border-radius: 8px;
+  --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--light-gray);
+  color: var(--text-color);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Navbar background */
+.custom-bg,
+.bg-color {
+  background-color: #fff; /* White navbar like Abhibus */
+}
+
+/* Text colors */
+.text-color {
+  color: var(--secondary-color);
+}
+
+.text-color1 {
+  color: var(--primary-color);
+}
+
+.border-color {
+  border-color: var(--secondary-color);
+}
+
+.custom-bg-text {
+  color: var(--light-gray);
+}
+
+/* Cards */
+.rounded-card {
+  padding: 1.5em .5em .5em;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  background-color: #fff;
+  color: var(--text-color);
+}
+
+.form-card {
+  padding: .8em;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  background-color: #fff;
+  color: var(--text-color);
+}
+
+.card {
+  transition: transform 0.2s ease;
+}
+
+.card:hover .product-card {
+  transform: scale(1.02);
+}
+
+/* Buttons */
+button, .btn {
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  padding: 0.6em 1.2em;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover, .btn:hover {
+  background-color: #b52b27; /* darker red */
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Navbar links */
+.navbar a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navbar a:hover {
+  color: var(--primary-color);
+}
+
+/* Form inputs */
+input, select, textarea {
+  border: 1px solid #ccc;
+  border-radius: var(--border-radius);
+  padding: 0.5em;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border: 1px solid var(--primary-color);
+  box-shadow: 0 0 6px rgba(217, 83, 79, 0.4);
+}
+
+.th-color {
+  color: #495057;
+}
+
+.nav-item {
+  color: #343a40;
+  transition: 0.1s ease;
+}
+.nav-item:hover {
+  border: 2px solid #343a40;
+  border-radius: 8px;
+}
+
+.bg-white {
+  padding: 20px;
+}
